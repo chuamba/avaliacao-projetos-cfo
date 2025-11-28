@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checklist de Avaliação de Projetos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Checklist de Avaliação de Projetos</h1>
+        <p>Este formulário foi elaborado para auxiliar na avaliação dos trabalhos da disciplina de Gestão de Projetos.</p>
+
+        <div class="section-header">
+            <h2>Informações Gerais</h2>
+        </div>
+        <div class="form-group">
+            <label for="groupNumber">Grupo nº:</label>
+            <input type="text" id="groupNumber" name="groupNumber">
+        </div>
+        <div class="form-group">
+            <label>Alunos:</label>
+            <input type="text" name="studentName1" placeholder="Nome do Aluno 1">
+            <input type="text" name="studentName2" placeholder="Nome do Aluno 2">
+            <input type="text" name="studentName3" placeholder="Nome do Aluno 3">
+            <input type="text" name="studentName4" placeholder="Nome do Aluno 4">
+            <input type="text" name="studentName5" placeholder="Nome do Aluno 5">
+            <input type="text" name="studentName6" placeholder="Nome do Aluno 6">
+            <input type="text" name="studentName7" placeholder="Nome do Aluno 7">
+        </div>
+        <div class="form-group">
+            <label for="projectTitle">Título do Projeto:</label>
+            <input type="text" id="projectTitle" name="projectTitle">
+        </div>
+        <div class="form-group">
+            <label for="evaluatorName">Nome do Avaliador(a):</label>
+            <input type="text" id="evaluatorName" name="evaluatorName">
+        </div>
+
+        <div class="section-header">
+            <h3>A. Avaliação dos Documentos (50 Pontos)</h3>
+        </div>
+
+        <div class="subsection">
+            <h4>1. Relatório da Reunião (15 Pontos)</h4>
+            <div class="criterion-group">
+                <p><strong>Adesão ao Modelo e Clareza (5 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>O relatório segue o modelo fornecido?</label>
+                    <input type="checkbox" name="relatorio_modelo_sim"> Sim
+                    <input type="checkbox" name="relatorio_modelo_nao"> Não
+                    <textarea name="relatorio_modelo_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Inclui Identificação (data, local, participantes)?</label>
+                    <input type="checkbox" name="relatorio_identificacao_sim"> Sim
+                    <input type="checkbox" name="relatorio_identificacao_nao"> Não
+                    <textarea name="relatorio_identificacao_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Apresenta Síntese dos Principais Pontos e Problemas?</label>
+                    <input type="checkbox" name="relatorio_sintese_sim"> Sim
+                    <input type="checkbox" name="relatorio_sintese_nao"> Não
+                    <textarea name="relatorio_sintese_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>A redação é clara, profissional e utiliza tópicos?</label>
+                    <input type="checkbox" name="relatorio_redacao_sim"> Sim
+                    <input type="checkbox" name="relatorio_redacao_nao"> Não
+                    <textarea name="relatorio_redacao_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+
+            <div class="criterion-group">
+                <p><strong>Objetividade e Conteúdo (5 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>O documento é conciso e direto?</label>
+                    <input type="checkbox" name="relatorio_conciso_sim"> Sim
+                    <input type="checkbox" name="relatorio_conciso_nao"> Não
+                    <textarea name="relatorio_conciso_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>As anotações sobre problemas e oportunidades são claras?</label>
+                    <input type="checkbox" name="relatorio_anotacoes_sim"> Sim
+                    <input type="checkbox" name="relatorio_anotacoes_nao"> Não
+                    <textarea name="relatorio_anotacoes_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+
+            <div class="criterion-group">
+                <p><strong>Matriz GUT e Justificativa (5 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>A Matriz GUT foi preenchida?</label>
+                    <input type="checkbox" name="relatorio_gut_preenchida_sim"> Sim
+                    <input type="checkbox" name="relatorio_gut_preenchida_nao"> Não
+                    <textarea name="relatorio_gut_preenchida_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>A justificativa para a prioridade do problema é clara?</label>
+                    <input type="checkbox" name="relatorio_gut_justificativa_sim"> Sim
+                    <input type="checkbox" name="relatorio_gut_justificativa_nao"> Não
+                    <textarea name="relatorio_gut_justificativa_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>A prioridade foi baseada na multiplicação G x U x T?</label>
+                    <input type="checkbox" name="relatorio_gut_multiplicacao_sim"> Sim
+                    <input type="checkbox" name="relatorio_gut_multiplicacao_nao"> Não
+                    <textarea name="relatorio_gut_multiplicacao_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+            <p class="total-points"><strong>Total de Pontos (Relatório): <span id="totalRelatorio">0</span> / 15</strong></p>
+            <p><strong>Observações Adicionais (Relatório da Reunião):</strong></p>
+            <textarea class="full-width-obs" name="obs_adicionais_relatorio"></textarea>
+        </div>
+
+        <div class="subsection">
+            <h4>2. PM Canvas (15 Pontos)</h4>
+            <div class="criterion-group">
+                <p><strong>Coerência e Sentido Lógico (7 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>Há conexão lógica entre os diferentes blocos do Canvas?</label>
+                    <input type="checkbox" name="pmcanvas_coerencia_sim"> Sim
+                    <input type="checkbox" name="pmcanvas_coerencia_nao"> Não
+                    <textarea name="pmcanvas_coerencia_obs" placeholder="Observações">Ex: Justificativa leva aos Objetivos.</textarea>
+                </div>
+            </div>
+
+            <div class="criterion-group">
+                <p><strong>Demonstração de Pensamento Holístico (8 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>Todos os blocos relevantes foram preenchidos?</label>
+                    <input type="checkbox" name="pmcanvas_blocos_sim"> Sim
+                    <input type="checkbox" name="pmcanvas_blocos_nao"> Não
+                    <textarea name="pmcanvas_blocos_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>O preenchimento cobre desde o "Por Quê" até o "Como"?</label>
+                    <input type="checkbox" name="pmcanvas_preenchimento_sim"> Sim
+                    <input type="checkbox" name="pmcanvas_preenchimento_nao"> Não
+                    <textarea name="pmcanvas_preenchimento_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+            <p class="total-points"><strong>Total de Pontos (PM Canvas): <span id="totalPMCanvas">0</span> / 15</strong></p>
+            <p><strong>Observações Adicionais (PM Canvas):</strong></p>
+            <textarea class="full-width-obs" name="obs_adicionais_pmcanvas"></textarea>
+        </div>
+
+        <div class="subsection">
+            <h4>3. Termo de Abertura de Projeto (TAP) (20 Pontos)</h4>
+            <div class="criterion-group">
+                <p><strong>Formalidade e Consistência (6 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>O TAP foi apresentado de forma formal?</label>
+                    <input type="checkbox" name="tap_formal_sim"> Sim
+                    <input type="checkbox" name="tap_formal_nao"> Não
+                    <textarea name="tap_formal_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>As informações são consistentes com o PM Canvas?</label>
+                    <input type="checkbox" name="tap_consistencia_sim"> Sim
+                    <input type="checkbox" name="tap_consistencia_nao"> Não
+                    <textarea name="tap_consistencia_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+
+            <div class="criterion-group">
+                <p><strong>Objetivos SMART Bem Definidos (8 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>Os objetivos são Específicos?</label>
+                    <input type="checkbox" name="tap_smart_especificos_sim"> Sim
+                    <input type="checkbox" name="tap_smart_especificos_nao"> Não
+                    <textarea name="tap_smart_especificos_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Os objetivos são Mensuráveis?</label>
+                    <input type="checkbox" name="tap_smart_mensuraveis_sim"> Sim
+                    <input type="checkbox" name="tap_smart_mensuraveis_nao"> Não
+                    <textarea name="tap_smart_mensuraveis_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Os objetivos são Atingíveis?</label>
+                    <input type="checkbox" name="tap_smart_atingiveis_sim"> Sim
+                    <input type="checkbox" name="tap_smart_atingiveis_nao"> Não
+                    <textarea name="tap_smart_atingiveis_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Os objetivos são Relevantes?</label>
+                    <input type="checkbox" name="tap_smart_relevantes_sim"> Sim
+                    <input type="checkbox" name="tap_smart_relevantes_nao"> Não
+                    <textarea name="tap_smart_relevantes_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Os objetivos têm um Prazo definido?</label>
+                    <input type="checkbox" name="tap_smart_prazo_sim"> Sim
+                    <input type="checkbox" name="tap_smart_prazo_nao"> Não
+                    <textarea name="tap_smart_prazo_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+
+            <div class="criterion-group">
+                <p><strong>Assinatura de Aprovação (6 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>O TAP contém a assinatura do Patrocinador (Comandante)?</label>
+                    <input type="checkbox" name="tap_assinatura_sim"> Sim
+                    <input type="checkbox" name="tap_assinatura_nao"> Não
+                    <textarea name="tap_assinatura_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+            <p class="total-points"><strong>Total de Pontos (TAP): <span id="totalTAP">0</span> / 20</strong></p>
+            <p><strong>Observações Adicionais (Termo de Abertura de Projeto):</strong></p>
+            <textarea class="full-width-obs" name="obs_adicionais_tap"></textarea>
+        </div>
+
+        <div class="section-header">
+            <h3>B. Avaliação da Apresentação Pitch (50 Pontos)</h3>
+        </div>
+
+        <div class="subsection">
+            <h4>1. Conteúdo e Estrutura (20 Pontos)</h4>
+            <div class="criterion-group">
+                <p><strong>Fluxo Lógico do Pitch (10 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>O Pitch segue um roteiro claro?</label>
+                    <input type="checkbox" name="pitch_roteiro_sim"> Sim
+                    <input type="checkbox" name="pitch_roteiro_nao"> Não
+                    <textarea name="pitch_roteiro_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>A abertura foi impactante?</label>
+                    <input type="checkbox" name="pitch_abertura_sim"> Sim
+                    <input type="checkbox" name="pitch_abertura_nao"> Não
+                    <textarea name="pitch_abertura_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Houve apresentação clara do problema?</label>
+                    <input type="checkbox" name="pitch_problema_sim"> Sim
+                    <input type="checkbox" name="pitch_problema_nao"> Não
+                    <textarea name="pitch_problema_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>A solução/benefícios foram destacados?</label>
+                    <input type="checkbox" name="pitch_solucao_sim"> Sim
+                    <input type="checkbox" name="pitch_solucao_nao"> Não
+                    <textarea name="pitch_solucao_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>O fechamento foi forte e conclusivo?</label>
+                    <input type="checkbox" name="pitch_fechamento_sim"> Sim
+                    <input type="checkbox" name="pitch_fechamento_nao"> Não
+                    <textarea name="pitch_fechamento_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+
+            <div class="criterion-group">
+                <p><strong>Respeito ao Tempo (10 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>O tempo máximo de 10 minutos foi respeitado?</label>
+                    <input type="checkbox" name="pitch_tempo_sim"> Sim
+                    <input type="checkbox" name="pitch_tempo_nao"> Não
+                    <textarea name="pitch_tempo_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>A apresentação foi direta e concisa?</label>
+                    <input type="checkbox" name="pitch_concisa_sim"> Sim
+                    <input type="checkbox" name="pitch_concisa_nao"> Não
+                    <textarea name="pitch_concisa_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+            <p class="total-points"><strong>Total de Pontos (Conteúdo e Estrutura): <span id="totalConteudoEstrutura">0</span> / 20</strong></p>
+            <p><strong>Observações Adicionais (Conteúdo e Estrutura):</strong></p>
+            <textarea class="full-width-obs" name="obs_adicionais_conteudo_estrutura"></textarea>
+        </div>
+
+        <div class="subsection">
+            <h4>2. Comunicação e Postura (20 Pontos)</h4>
+            <div class="criterion-group">
+                <p><strong>Capacidade de Persuasão e Segurança (10 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>A equipe demonstrou capacidade de "vender o projeto"?</label>
+                    <input type="checkbox" name="comunicacao_persuasao_sim"> Sim
+                    <input type="checkbox" name="comunicacao_persuasao_nao"> Não
+                    <textarea name="comunicacao_persuasao_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>A fala demonstrou segurança e confiança?</label>
+                    <input type="checkbox" name="comunicacao_seguranca_sim"> Sim
+                    <input type="checkbox" name="comunicacao_seguranca_nao"> Não
+                    <textarea name="comunicacao_seguranca_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>A equipe demonstrou engajamento com a proposta?</label>
+                    <input type="checkbox" name="comunicacao_engajamento_sim"> Sim
+                    <input type="checkbox" name="comunicacao_engajamento_nao"> Não
+                    <textarea name="comunicacao_engajamento_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+
+            <div class="criterion-group">
+                <p><strong>Divisão de Papéis e Postura Profissional (10 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>Houve divisão de papéis entre os membros da equipe?</label>
+                    <input type="checkbox" name="comunicacao_divisao_sim"> Sim
+                    <input type="checkbox" name="comunicacao_divisao_nao"> Não
+                    <textarea name="comunicacao_divisao_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>A postura geral demonstrou profissionalismo e respeito?</label>
+                    <input type="checkbox" name="comunicacao_postura_sim"> Sim
+                    <input type="checkbox" name="comunicacao_postura_nao"> Não
+                    <textarea name="comunicacao_postura_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Foram observadas demonstrações de liderança e integridade?</label>
+                    <input type="checkbox" name="comunicacao_lideranca_sim"> Sim
+                    <input type="checkbox" name="comunicacao_lideranca_nao"> Não
+                    <textarea name="comunicacao_lideranca_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+            <p class="total-points"><strong>Total de Pontos (Comunicação e Postura): <span id="totalComunicacaoPostura">0</span> / 20</strong></p>
+            <p><strong>Observações Adicionais (Comunicação e Postura):</strong></p>
+            <textarea class="full-width-obs" name="obs_adicionais_comunicacao_postura"></textarea>
+        </div>
+
+        <div class="subsection">
+            <h4>3. Recursos Visuais (10 Pontos)</h4>
+            <div class="criterion-group">
+                <p><strong>Qualidade e Função dos Recursos (10 Pontos)</strong></p>
+                <div class="criterion-item">
+                    <label>Os slides apoiaram a fala da equipe?</label>
+                    <input type="checkbox" name="recursos_slides_sim"> Sim
+                    <input type="checkbox" name="recursos_slides_nao"> Não
+                    <textarea name="recursos_slides_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Os pontos principais foram ilustrados de forma clara?</label>
+                    <input type="checkbox" name="recursos_ilustracao_sim"> Sim
+                    <input type="checkbox" name="recursos_ilustracao_nao"> Não
+                    <textarea name="recursos_ilustracao_obs" placeholder="Observações"></textarea>
+                </div>
+                <div class="criterion-item">
+                    <label>Os slides evitaram excesso de informações ou texto?</label>
+                    <input type="checkbox" name="recursos_texto_sim"> Sim
+                    <input type="checkbox" name="recursos_texto_nao"> Não
+                    <textarea name="recursos_texto_obs" placeholder="Observações"></textarea>
+                </div>
+            </div>
+            <p class="total-points"><strong>Total de Pontos (Recursos Visuais): <span id="totalRecursosVisuais">0</span> / 10</strong></p>
+            <p><strong>Observações Adicionais (Recursos Visuais):</strong></p>
+            <textarea class="full-width-obs" name="obs_adicionais_recursos_visuais"></textarea>
+        </div>
+
+        <div class="section-header">
+            <h3>Observações Finais sobre a Avaliação</h3>
+        </div>
+        <div class="form-group">
+            <label for="obsGeralCoerencia">Coerência Geral: O projeto demonstra alinhamento com a estratégia e foco no valor?</label>
+            <textarea id="obsGeralCoerencia" name="obsGeralCoerencia"></textarea>
+        </div>
+        <div class="form-group">
+            <label for="obsLideranca">Habilidades de Liderança: A comunicação e a segurança na apresentação refletem a capacidade de motivar, guiar e influenciar a equipe?</label>
+            <textarea id="obsLideranca" name="obsLideranca"></textarea>
+        </div>
+        <div class="form-group">
+            <label for="obsQualidadeEntrega">Qualidade da Entrega: O plano de projeto é holístico? O tempo e o custo são apropriados?</label>
+            <textarea id="obsQualidadeEntrega" name="obsQualidadeEntrega"></textarea>
+        </div>
+
+        <div class="section-header">
+            <h3>Somatória Total</h3>
+        </div>
+        <div class="form-group" style="text-align: center; font-size: 1.5em; font-weight: bold; background-color: #f0f0f0; padding: 20px; border-radius: 8px;">
+            <label for="totalGeral">NOTA FINAL:</label>
+            <div id="totalGeral" style="font-size: 2em; color: #0056b3; margin-top: 10px;">0 / 100</div>
+        </div>
+
+        <button type="submit" id="submitForm">Gerar Resumo da Avaliação e Baixar PDF</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js?v=6"></script>
+</body>
+</html>
