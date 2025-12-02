@@ -247,7 +247,7 @@ function generateSummaryAndPDF() {
             studentNames.push(studentName);
         }
     }
-    const studentNamesText = studentNames.length > 0 ? studentNames.join(", ") : "Não Informado";
+    const studentNamesText = studentNames.length > 0 ? studentNames.map((name, index) => `${index + 1}. ${name}`).join("\n") : "Não Informado";
 
     const projectTitle = document.getElementById("projectTitle").value || "Não Informado";
     const evaluatorName = document.getElementById("evaluatorName").value || "Não Informado";
@@ -263,7 +263,7 @@ function generateSummaryAndPDF() {
     const totalApresentacao = totalConteudoEstrutura + totalComunicacaoPostura + totalRecursosVisuais;
     const totalGeral = totalDocumentos + totalApresentacao;
     
-    let summary = `RESUMO DA AVALIAÇÃO\n\nGrupo nº: ${groupNumber}\nAlunos: ${studentNamesText}\nProjeto: ${projectTitle}\nAvaliador(a): ${evaluatorName}\n\n--- DOCUMENTOS (50 Pontos) ---\nRelatório da Reunião: ${totalRelatorio} / 15\nPM Canvas: ${totalPMCanvas} / 15\nTermo de Abertura de Projeto (TAP): ${totalTAP} / 20\nSubtotal Documentos: ${totalDocumentos} / 50\n\n--- APRESENTAÇÃO PITCH (50 Pontos) ---\nConteúdo e Estrutura: ${totalConteudoEstrutura} / 20\nComunicação e Postura: ${totalComunicacaoPostura} / 20\nRecursos Visuais: ${totalRecursosVisuais} / 10\nSubtotal Apresentação: ${totalApresentacao} / 50\n\n=== TOTAL GERAL: ${totalGeral} / 100 ===`;
+    let summary = `RESUMO DA AVALIAÇÃO\n\nGrupo nº: ${groupNumber}\nProjeto: ${projectTitle}\nAvaliador(a): ${evaluatorName}\n\nAlunos:\n${studentNamesText}\n\n--- DOCUMENTOS (50 Pontos) ---\nRelatório da Reunião: ${totalRelatorio} / 15\nPM Canvas: ${totalPMCanvas} / 15\nTermo de Abertura de Projeto (TAP): ${totalTAP} / 20\nSubtotal Documentos: ${totalDocumentos} / 50\n\n--- APRESENTAÇÃO PITCH (50 Pontos) ---\nConteúdo e Estrutura: ${totalConteudoEstrutura} / 20\nComunicação e Postura: ${totalComunicacaoPostura} / 20\nRecursos Visuais: ${totalRecursosVisuais} / 10\nSubtotal Apresentação: ${totalApresentacao} / 50\n\n=== TOTAL GERAL: ${totalGeral} / 100 ===`;
 
     // Gerar PDF usando jsPDF
     generatePDF(summary, groupNumber, projectTitle);
